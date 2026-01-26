@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<DataProcessor uuid="3328906a-da43-4f40-b283-5243ed3fd92a">
+		<InternalInfo>
+			<xr:GeneratedType name="DataProcessorObject.РаботаСKafkaЧерезВК" category="Object">
+				<xr:TypeId>8f578081-c497-4bb9-a478-8106528a6f1f</xr:TypeId>
+				<xr:ValueId>5079fd05-d51c-48cc-8e74-0068723db245</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DataProcessorManager.РаботаСKafkaЧерезВК" category="Manager">
+				<xr:TypeId>c2ba83f1-ff85-41bf-89e4-054f7f620630</xr:TypeId>
+				<xr:ValueId>78a41623-6088-4b92-be5f-c86b76ab4bc5</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>РаботаСKafkaЧерезВК</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Работа с kafka через ВК</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<UseStandardCommands>true</UseStandardCommands>
+			<DefaultForm>DataProcessor.РаботаСKafkaЧерезВК.Form.Пример</DefaultForm>
+			<AuxiliaryForm/>
+			<IncludeHelpInContents>false</IncludeHelpInContents>
+			<ExtendedPresentation/>
+			<Explanation/>
+		</Properties>
+		<ChildObjects>
+			<Form>Пример</Form>
+			<Template>librdkafka_win32</Template>
+			<Template>librdkafka_win64</Template>
+			<Template>librdkafka_linux32</Template>
+			<Template>librdkafka_linux64</Template>
+		</ChildObjects>
+	</DataProcessor>
+</MetaDataObject>
